@@ -1,17 +1,17 @@
 # Claude Email Agent
 
-Schlanker E-Mail-Assistent als Claude-Artifact, eine einzige Datei: `index.html`.
+A lean email assistant built as a Claude artifact, in a single file: `index.html`.
 
-## Funktionen
-- Gmail-Liste mit Relevanzfilter, Dringlichkeit und „Antwort nötig“ (Claude Haiku)
-- Zusammenfassung (Claude Sonnet) und Antwortentwurf (Claude Opus), nur auf Klick
-- Entwurf in Gmail speichern; die App sendet und löscht nichts
-- Suche per Sprache oder Text
-- Kontakte mit Farben, Farbpaletten, acht Sprachen, Handy-Ansicht
+## Features
+- Gmail list with relevance filter, urgency and "needs reply" markers (Claude Haiku)
+- Summary (Claude Sonnet) and reply draft (Claude Opus), only on click
+- Save a draft to Gmail; the app never sends or deletes anything
+- Search by voice or text
+- Contacts with colors, color palettes, eight UI languages, mobile layout
 
-## Nutzung
-Die Datei läuft nur als Artifact in Claude mit diesen Berechtigungen:
-`db`, `user`, `desktop`, `sample`, `dictation` und `mcp` (Gmail: `search_threads`, `get_thread`, `create_draft`).
-Als normale Webseite geöffnet, hat sie keinen Zugriff auf Gmail oder Claude.
+## Usage
+The file only works as an artifact inside Claude with these capabilities:
+`db`, `user`, `desktop`, `sample`, `dictation` and `mcp` (Gmail: `search_threads`, `get_thread`, `create_draft`).
+Opened as a regular web page, it has no access to Gmail or Claude.
 
-E-Mails, Kontakte und Zugangsdaten sind nicht Teil dieses Repositorys.
+Emails, contacts and credentials are not part of this repository.
