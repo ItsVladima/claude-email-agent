@@ -7,6 +7,8 @@ A lean email assistant built as a Claude artifact, in a single file: `index.html
 - Summary (Claude Sonnet) and reply draft (Claude Opus), only on click
 - Save a draft to Gmail; the app never sends or deletes anything
 - Search by voice or text
+- Compose a new email from a pasted message or your own text, plus keywords (Claude Opus)
+- Interim report for a chosen day or date range, built from your dated notes, to several recipients
 - Contacts with colors, color palettes, eight UI languages, mobile layout
 
 ## Requirements
@@ -47,6 +49,7 @@ The file only works as an artifact inside Claude. Opened as a regular web page, 
 ## Good to know
 - Claude calls made by the app count towards your own usage limit.
 - Contacts, settings and ratings are stored privately per user in the artifact. Mail text is not stored.
+- Report notes come from a file you load (.md or .txt) or paste. They are never stored; start each day with its date, e.g. `## 2026-12-13`.
 - Voice input works in the main Claude window in a supported browser or the desktop app. Elsewhere, type your search or use your keyboard's dictation and press Enter.
 
 Emails, contacts and credentials are not part of this repository.
